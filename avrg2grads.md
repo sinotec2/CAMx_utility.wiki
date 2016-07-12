@@ -23,14 +23,13 @@ Relative scripts
 #####monpm.cs    
 [kuang@master con09]$ cat ~/bin/monpm.cs    
 >
-    for sp in PM10 PM25;do    
-        for n in {1..8};do    
-            m=$(( n*4 ))    
-            `montage` -geometry +4+4 $(ls -rt *$sp".png" |head -n$m|tail -n4) $n".pdf"    
-        done    
-        `[pdf_all](https://github.com/sinotec2/camxruns/blob/master/pdf_all)` ? $1_$sp    
-    done    
-
+for sp in PM10 PM25;do    
+for n in {1..8};do    
+m=$(( n*4 ))    
+`montage` -geometry +4+4 $(ls -rt *$sp".png" |head -n$m|tail -n4) $n".pdf"    
+done    
+`[pdf_all](https://github.com/sinotec2/camxruns/blob/master/pdf_all)` ? $1_$sp    
+done    
 
 `[montage](http://www.imagemagick.org/script/montage.php)` is a linux command of **[ImageMagick](http://www.imagemagick.org/script/index.php)** package.    
 
