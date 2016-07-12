@@ -6,7 +6,7 @@ Transform 5-dimensional CAMx(UAM) unformatted file into [GrADS](http://cola.gmu.
 3.     number of interval hours (1 for O3, 24 for PM's 720/744 for month average)    
 
 #####Output    
-     ROOTspecnam.ga (big_endian binary gridded data file for [GrADS](http://cola.gmu.edu/grads/))    
+     ROOTspecnam.ga (big_endian binary gridded data file for GrADS)    
      ROOTspecnam.ctl (grads control file)    
 #####excution(such as)    
 >    1. `slim` / `shk` / `dmavrg` / `tmavrg`  ... etc preparation    
@@ -22,6 +22,7 @@ Transform 5-dimensional CAMx(UAM) unformatted file into [GrADS](http://cola.gmu.
 Relative scripts    
 #####monpm.cs    
 [kuang@master con09]$ cat ~/bin/monpm.cs    
+>
     for sp in PM10 PM25;do    
         for n in {1..8};do    
             m=$(( n*4 ))    
