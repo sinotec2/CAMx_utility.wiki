@@ -21,7 +21,6 @@ Transform 5-dimensional CAMx(UAM) unformatted file into [GrADS](http://cola.gmu.
      2. TWN_COUNTY.dbf  TWN_COUNTY.prj  TWN_COUNTY.shp  TWN_COUNTY.shx    
 Relative scripts    
 #####monpm.cs    
->    
 [kuang@master con09]$ cat ~/bin/monpm.cs    
     for sp in PM10 PM25;do    
         for n in {1..8};do    
