@@ -9,12 +9,12 @@ Transform 5-dimensional CAMx(UAM) unformatted file into [GrADS](http://cola.gmu.
      ROOTspecnam.ga (big_endian binary gridded data file for GrADS)    
      ROOTspecnam.ctl (grads control file)    
 #####excution(such as)    
->    1. `slim` / `shk` / `dmavrg` / `tmavrg`  ... etc preparation    
-     2. for i in 5 6;do `avrg2grads` _1309_Hs_.S.grd02LD $i 24;done (for **PM2.5** and **PM10**)    
-     3. `grads` -p -b -c 'run XX.gs' (generate the png's)    
-     4. `~/bin/monpm.cs` **amn** (**amn**=jan~dec) montage 4 in one page and merge into multipage pdf_file, OR    
-     5. for i in {01..31};do <montage> -geometry +4+4 ??L$i"DEC2010.png" $i.pdf;done; pdf_all ?? dec_O3    
-     6. the resultant files: **amn**_**spec**.pdf  (amn=jan~dec) (spec=O3,PM2.5, PM10 ...)    
+>1. `slim` / `shk` / `dmavrg` / `tmavrg`  ... etc preparation    
+2. for i in 5 6;do `avrg2grads` _1309_Hs_.S.grd02LD $i 24;done (for **PM2.5** and **PM10**)    
+3. `grads` -p -b -c 'run XX.gs' (generate the png's)    
+4. `~/bin/monpm.cs` **amn** (**amn**=jan~dec) montage 4 in one page and merge into multipage pdf_file, OR    
+5. for i in {01..31};do <montage> -geometry +4+4 ??L$i"DEC2010.png" $i.pdf;done; pdf_all ?? dec_O3    
+6. the resultant files: **amn**_**spec**.pdf  (amn=jan~dec) (spec=O3,PM2.5, PM10 ...)    
 
 #####Other files needed:    
      1. color.gs cbar.gs    
