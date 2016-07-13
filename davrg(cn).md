@@ -5,7 +5,7 @@
     davrg FILE1 FILE2 FILE3    
 ###使用範例    
 計算4G模擬個案與背景(Hs)的差異，重複12個月份
-> for i in {01..12};do export a=con$i/10$i'_'Hs'.S.grd02DM'; export b=con$i/10$i'_'4G'.S.grd02DM';export c=con$i/'4G.S.grd02DM';**`davrg`** $b $a $c ;done&    
+> for i in {01..12};do export a=con$i/10$i'_'Hs'.S.grd02D'; export b=con$i/10$i'_'4G'.S.grd02D';export c=con$i/'4G.S.grd02D';**`davrg`** $b $a $c ;done&    
 
 計算春季4G/6C4G模擬個案與背景(Hs)的差異    
 (4) davrg       -> do deviations of incremental and backgrounds    
@@ -15,4 +15,8 @@ $ for i in 4G 6C4G;do **`davrg`** MAMbN2_$i.S.grd02L MAM_Hs.S.grd02L MAM_$i.S.gr
 $ **`davrg`** MAM_6C4G.S.grd02L MAM_4G.S.grd02L MAM_6C.S.grd02L               !6C = 6C4G - 4G    
 
 ###平行化版本    
-目前版本為平行化版本。
+目前版本[davrg0.par.f](https://github.com/sinotec2/CAMx_utility/blob/master/davrg0.par.f)為平行化版本。    
+###檔案的時間性    
+由於此版並不會針對物質種類做時間的篩選，如夜間還是會做臭氧的計算，因此其結果須特別注意處理。    
+至於其他如24小時平均值、8小時平均值等，先進行時間平均或先進行相減再時間平均，結果是一樣的(算數中的分配律與結合律)。    
+然而若是是取極大值，此二作業的順序對結果將會造成很大的差異。按照法規的規定，必須先進行相減後，再求取最大值。    
