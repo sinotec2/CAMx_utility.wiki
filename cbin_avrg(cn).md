@@ -29,6 +29,10 @@ echo $first"  "$i
 done    
 mv cbin_all.result $2    
 
+####將全年12個月執行結果串連成一大檔    
+重複執行各個排放量方案：
+>for i in Hs 4G 6C4G;do export a="con??/10??_"$i".S.grd02DM";export b="Annual/10AL_"$i".S.grd02DM";**`cbin_all`** "$a" "$b">&cbin.out.$i;done&    
+
 ###如何確認avrg檔案的起迄時間以及檔案的完整性？    
 1.  由ROOT.out檔案的最末三行，可以知道程式是否完整執行完。    
 2.  使用指令`tmavrg file`若表頭的起迄時間與檔案尾端時間不一致，會在螢幕上顯示訊息。    
