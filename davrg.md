@@ -9,7 +9,7 @@ Calculate the difference between 4G case and background(Hs), repeat for 12 month
 
 Doing deviations of incremental from background concentration(Hs) for 4G/6C4G cases in spring season:        
 >
-$ for i in 4G 6C4G Hs;do mv MAM_$i.S.grd02L MAMbN2_$i.S.grd02L;done     !先更名，每次模擬必有背景with "b"ackgrounds    
+$ for i in 4G 6C4G Hs;do mv MAM_$i.S.grd02L MAMbN2_$i.S.grd02L;done     !rename firstly, let the names be with "b" respect to backgrounds.    
 $ for i in 4G 6C4G;do **`davrg`** MAMbN2_$i.S.grd02L MAM_Hs.S.grd02L MAM_$i.S.grd02L;done    
 $ **`davrg`** MAM_6C4G.S.grd02L MAM_4G.S.grd02L MAM_6C.S.grd02L               !6C = 6C4G - 4G    
 
