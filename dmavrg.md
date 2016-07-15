@@ -1,6 +1,6 @@
 ###Objective    
 CAMx simulation outputs are in the architecture of  hourly time-frame, but the air quality standards in the aerosol-related items are in the daily average time-frame. Also the model simulation guideline requires the day-averaged contour plots, so one need to carry out the simulation results as daily average.
-As for ozone, air quality standards do not regulate its daily average, but the daily maximum values, so this routine do  more for ozone, marked as the last one species, the variable name is O3_DE (daily extreme).
+As for ozone, air quality standards do not regulate its daily average, but the daily maximum values, so this routine do  more for ozone, marked as the last one species, the variable name is **O3_DE** (daily extreme).
 ### Use    
     dmavrg FILE    
 ### Result files     
@@ -32,7 +32,7 @@ As for ozone, air quality standards do not regulate its daily average, but the d
    120.9900 23.61000 0 -124500.0 -205500.0    
    3000.000 3000.000 8313712    
            0 10.00000 40.00000 0.0000000E + 00    
-   1O3D 2NO2D 3SO2D 4VOCD 5PM25D 6PM10D 7PNO3D 8PSO4D **9O3_DE**    
+   1O3D 2NO2D 3SO2D 4VOCD 5PM25D 6PM10D 7PNO3D 8PSO4D 9**O3_DE**    
 
 ### Parallelization    
 The current version of [dmavrg.f] (https://github.com/sinotec2/CAMx_utility/blob/master/dmavrg.f) has been edited in parallelized formulation.
