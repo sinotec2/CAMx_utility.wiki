@@ -7,22 +7,22 @@ There are alternative two ways: the former only applied to a file name, all mode
     dayavrg ROOT.S.grd02    
     or:    
     dayavrg ROOT.S.grd02 Start_yymmdd End_mmdd    
-### Results    
-There are two groups of files for ozone and PM files, file names are    
+###Results    
+There are two groups of files for ozone and PM files, file names are     
 
     o3h_ROOT.grd hour ozone maximum concentration of two-dimensional data file, ASCII format.    
     o38h_ROOT.grd ozone 8 hours maximum concentration of two-dimensional data file, ASCII format.    
     pm25_ROOT.grd PM2.5 daily maximum concentration of two-dimensional data file, ASCII format.    
     pm10_ROOT.grd daily maximum concentration of suspended particles in the two-dimensional data file, ASCII format.    
-###Example     
+###Example      
 
     dayavrg1.3b 1009_2linp6f.S.grd02 100901 0930    
-### Coordinates version    
-To meet the base map coordinate system, provided here two `dayavrg` version    
+###Coordinates version    
+To meet the base map coordinate system, provided here two `dayavrg` version     
 
     dayavrg1.3.par.f UTM version    
     dayavrg1.3.parG.f geotic (LL) versions    
 The latter can be applied in [MeteoInfo] (http://www.meteothinker.com/) software systems.    
-### Note    
+###Note    
 1. In accordance with regulations, the maximum daily or hourly values must take top 1% rank, to avoid taking an unreasonable extremes. However, in this version, there was no such a consideration.     
 2. Sometimes the simulation results in boundary are unreasonable values, such as 0 or a particular low values. SURFER will get stick contours around the map. ASCII .grd file shall set to a maximum value to be cut off. This version also no such considerations.    
