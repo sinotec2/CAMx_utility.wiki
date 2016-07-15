@@ -7,7 +7,7 @@ As for ozone, air quality standards do not regulate its daily average, but the d
 `dmavrg` execution result will produce a file, which name is *FILE***D**, is also [CAMx (UAM)] (https://github.com/sinotec2/camxruns/wiki/CAMx(UAM)%E7%9A%84%E6%AA%94%E6%A1%88%E6%A0%BC%E5%BC%8F) file format.    
 ### Usage examples    
 >
-[Kuang @ master con09] $ `pick` 1009_bs.S.grd02    
+[Kuang @ master con09] $ [`pick`](https://github.com/sinotec2/CAMx_utility/blob/master/pick_avrg.f) 1009_bs.S.grd02    
  1009_bs.S.grd02    
  BEG & END jules: 10243 10273    
  BEG & END dates: 100831 100930    
@@ -22,7 +22,7 @@ As for ozone, air quality standards do not regulate its daily average, but the d
  1009_bs.S.grd02    
  1009_bs.S.grd02**D**    
  normal end    
-[Kuang @ master con09] $ pick 1009_bs.S.grd02D    
+[Kuang @ master con09] $ [`pick`](https://github.com/sinotec2/CAMx_utility/blob/master/pick_avrg.f)  1009_bs.S.grd02D    
  1009_bs.S.grd02D    
  BEG & END jules: 10243 10273    
  BEG & END dates: 100831 100930    
