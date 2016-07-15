@@ -23,4 +23,6 @@
     dayavrg1.3.par.f	UTM版本    
     dayavrg1.3.parG.f	geotic (LL)版本    
 後者可以適用在[MeteoInfo](http://www.meteothinker.com/)軟體系統。    
-
+###注意    
+1.    按照法規，最大小時與最大日必須取所有模擬期間之前1%值，避免取到不合理的極端值。然而在本版本中，並無此一考量。    
+2.    邊界上有時會有不合理值，如0或特定低值，SURFER .grd檔內須將其設為一極大值，以將其切割掉。本版本中也無一考量。   
