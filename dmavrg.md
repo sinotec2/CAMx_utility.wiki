@@ -33,6 +33,7 @@ As for ozone, air quality standards do not regulate its daily average, but the d
    3000.000 3000.000 8313712    
            0 10.00000 40.00000 0.0000000E + 00    
    1O3D 2NO2D 3SO2D 4VOCD 5PM25D 6PM10D 7PNO3D 8PSO4D **9O3_DE**    
+
 ### Parallelization    
 The current version of [dmavrg.f] (https://github.com/sinotec2/CAMx_utility/blob/master/dmavrg.f) has been edited in parallelized formulation.
 ### Note
@@ -40,4 +41,4 @@ The current version of [dmavrg.f] (https://github.com/sinotec2/CAMx_utility/blob
 If the single-batch simulation not starts and ends at 0:00 exactly, the daily average calculation will be wrong due to insufficient number of hours. Although the program has been considered in such of case, it precisely calculate the actual number of hours of the day as average denominator, however due to lack certain hour simulation results, the daily averages of begin or end days are still incorrect.
 Suggested remedy: first link all the simulation results to a annual-based file by using ([`cbin`] (https://github.com/sinotec2/CAMx_utility/blob/master/cbin_avrg.par.f)), then doing `dmavrg`. So one can eliminate this error.
 #### 2. File suffix confusion
-Both the suffix of `dmavrg` and `depo` results file names are *file***D**, but the deposition file name should contain  *.depn.*, and therefore will not cause confusion.
+Both the suffixes of `dmavrg` and `depo` results file names are *file***D**, but the deposition file name should contain  *.depn.*, and therefore will not cause confusion.
