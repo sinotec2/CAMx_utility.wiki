@@ -4,7 +4,7 @@ CAMx模擬沉降量輸出結果的後處理程式。由於程式輸出物質種�
 ###使用    
     depo FILE    
 ###結果檔案        
-`depo`執行結果只會產生一個檔，檔名為FILE**D**，亦為[CAMx(UAM)](https://github.com/sinotec2/camxruns/wiki/CAMx(UAM)%E7%9A%84%E6%AA%94%E6%A1%88%E6%A0%BC%E5%BC%8F)格式檔案。    
+`depo`執行結果只會產生一個檔，檔名為*FILE***D**，亦為[CAMx(UAM)](https://github.com/sinotec2/camxruns/wiki/CAMx(UAM)%E7%9A%84%E6%AA%94%E6%A1%88%E6%A0%BC%E5%BC%8F)格式檔案。    
 ###使用範例    
 >
 [kuang@master con09]$ ls \*depn\* -lrt    
