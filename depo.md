@@ -31,6 +31,6 @@ Integration results include 3 items of sulfur(S), nitrogen(N) and total(T) acid 
 -rw-rw-r-- 1 kuang kuang 393449212 Jul 15 15:18 1009_bs.depn.grd02**D**    
 
 ### Parallel version    
-The current version [depo.f] (https://github.com/sinotec2/CAMx_utility/blob/master/depo.f) has been parallelized version.    
+The current version [depo.f] (https://github.com/sinotec2/CAMx_utility/blob/master/depo.f) has been edited in parallelized formulation.    
 ### Note    
 Since pollutant deposition generally refers to the cumulative amount during a certain period of time. While the simulation results of CAMx are written in hourly time-frame. `depo` will not change the structure of time-frame. The subsequent processing such as seasonally or annually analysis should be taken accumulated.    
