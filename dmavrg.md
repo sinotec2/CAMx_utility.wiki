@@ -41,4 +41,4 @@ The current version of [dmavrg.f] (https://github.com/sinotec2/CAMx_utility/blob
 If the single-batch simulation not starts and ends at 0:00 exactly, the daily average calculation will be wrong due to insufficient number of hours. Although the program has been considered in such of case, it precisely calculate the actual number of hours of the day as average denominator, however due to lack certain hour simulation results, the daily averages of begin or end days are still incorrect.
 Suggested remedy: first link all the simulation results to a annual-based file by using ([`cbin`] (https://github.com/sinotec2/CAMx_utility/blob/master/cbin_avrg.par.f)), then doing `dmavrg`. So one can eliminate this error.
 #### 2. File suffix confusion
-Both the suffixes of `dmavrg` and `depo` results file names are *file***D**, but the deposition file name should contain  *.depn.*, and therefore will not cause confusion.
+Both the suffixes of `dmavrg` and [`depo`](https://github.com/sinotec2/CAMx_utility/blob/master/depo.f) ) results file names are *file***D**, but the deposition file name should contain  *.depn.*, and therefore will not cause confusion.
