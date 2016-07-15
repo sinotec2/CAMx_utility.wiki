@@ -1,5 +1,5 @@
 ###Objective    
-This program is used to filter and combine the CAMx deposition simulation results(.depn. files). Since the program outputs lots of quantities, all substances with their dry deposition velocities (_DV), the amount of dry deposition (_DD), the amount of wet deposition (_DD), and the liquid water concentration (_LC), a total of NOSPEC x 4 variables , it is necessary to do filtering and grouping jobs.    
+This program is used to filter and combine the CAMx deposition simulation results(.depn. files). Since the program outputs lots of quantities, all substances with their dry deposition velocities (_DV), the amount of dry deposition (_WD), the amount of wet deposition (_DD), and the liquid water concentration (_LC), a total of NOSPEC x 4 variables , it is necessary to do filtering and grouping jobs.    
 Integration results include 3 items of sulfur(S), nitrogen(N) and total(T) acid depositions by the dry deposition, wet deposition, and the total deposition amount of dry and wet in unit of kg/ha/hr, and the liquid concentration (10 ^ (-6) eq / liter) for the 3 items.    
 ###Use    
 
