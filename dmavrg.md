@@ -4,7 +4,7 @@ As for ozone, air quality standards do not regulate its daily average, but the d
 ### Use    
     dmavrg FILE    
 ### Result files     
-`dmavrg` execution result will produce a file, which name is *FILE***D *, is also [CAMx (UAM)] (https://github.com/sinotec2/camxruns/wiki/CAMx(UAM)%E7%9A%84%E6%AA%94%E6%A1%88%E6%A0%BC%E5%BC%8F) file format.    
+`dmavrg` execution result will produce a file, which name is *FILE***D**, is also [CAMx (UAM)] (https://github.com/sinotec2/camxruns/wiki/CAMx(UAM)%E7%9A%84%E6%AA%94%E6%A1%88%E6%A0%BC%E5%BC%8F) file format.    
 ### Usage examples    
 >
 [Kuang @ master con09] $ `pick` 1009_bs.S.grd02    
