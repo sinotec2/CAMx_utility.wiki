@@ -4,7 +4,7 @@ As for ozone, air quality standards do not regulate its daily average, but the d
 ### Use    
     dmavrg FILE    
 ### Result files     
-`dmavrg` execution result will produce a file, which name is *FILE***D**, is also [CAMx (UAM)] (https://github.com/sinotec2/camxruns/wiki/CAMx(UAM)%E7%9A%84%E6%AA%94%E6%A1%88%E6%A0%BC%E5%BC%8F) file format.    
+[`dmavrg`](https://github.com/sinotec2/CAMx_utility/blob/master/dmavrg.f) execution result will produce a file, which name is *FILE***D**, is also [CAMx (UAM)] (https://github.com/sinotec2/camxruns/wiki/CAMx(UAM)%E7%9A%84%E6%AA%94%E6%A1%88%E6%A0%BC%E5%BC%8F) file format.    
 ### Usage examples    
 >
 [Kuang @ master con09] $ [`pick`](https://github.com/sinotec2/CAMx_utility/blob/master/pick_avrg.f) 1009_bs.S.grd02    
@@ -18,7 +18,7 @@ As for ozone, air quality standards do not regulate its daily average, but the d
    3000.000 3000.000 8313712    
            0 10.00000 40.00000 0.0000000E + 00    
    1O3 2NO2 3SO2 4VOC 5PM25 6PM10 7PNO3 8PSO4    
-[Kuang @ master con09] $ `dmavrg` 1009_bs.S.grd02    
+[Kuang @ master con09] $ [`dmavrg`](https://github.com/sinotec2/CAMx_utility/blob/master/dmavrg.f) 1009_bs.S.grd02    
  1009_bs.S.grd02    
  1009_bs.S.grd02**D**    
  normal end    
@@ -39,6 +39,6 @@ The current version of [dmavrg.f] (https://github.com/sinotec2/CAMx_utility/blob
 ### Note
 #### 1. Insufficient of 24 hour values
 If the single-batch simulation not starts and ends at 0:00 exactly, the daily average calculation will be wrong due to insufficient number of hours. Although the program has been considered in such of case, it precisely calculate the actual number of hours of the day as average denominator, however due to lack certain hour simulation results, the daily averages of begin or end days are still incorrect.
-Suggested remedy: first link all the simulation results to a annual-based file by using ([`cbin`] (https://github.com/sinotec2/CAMx_utility/blob/master/cbin_avrg.par.f)), then doing `dmavrg`. So one can eliminate this error.
+Suggested remedy: first link all the simulation results to a annual-based file by using ([`cbin`] (https://github.com/sinotec2/CAMx_utility/blob/master/cbin_avrg.par.f)), then doing [`dmavrg`](https://github.com/sinotec2/CAMx_utility/blob/master/dmavrg.f). So one can eliminate this error.
 #### 2. File suffix confusion
-Both the suffixes of `dmavrg` and [`depo`](https://github.com/sinotec2/CAMx_utility/blob/master/depo.f) ) results file names are *file***D**, but the deposition file name should contain  *.depn.*, and therefore will not cause confusion.
+Both the suffixes of [`dmavrg`](https://github.com/sinotec2/CAMx_utility/blob/master/dmavrg.f) and [`depo`](https://github.com/sinotec2/CAMx_utility/blob/master/depo.f) results file names are *file***D**, but the deposition file name should contain  *.depn.*, and therefore will not cause confusion.
