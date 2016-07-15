@@ -39,6 +39,7 @@ CAMx模擬沉降量輸出結果的後處理程式。由於程式輸出物質種�
    3000.000       3000.000              83         137           1           2    
            0   10.00000       40.00000      0.0000000E+00    
    1PSO4_DD   2PNO3_DD   3SnN _DD   4PSO4_WD   5PNO3_WD   6SnN _WD   7PSO4_LC   8PNO3_LC   9SnN _LC  10PSO4_TD  11PNO3_TD  12SnN _TD    
+
 ###平行化版本    
 目前版本[depo.f](https://github.com/sinotec2/CAMx_utility/blob/master/depo.f)已經是平行化版本。    
 ###注意    
