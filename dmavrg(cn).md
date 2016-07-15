@@ -33,6 +33,7 @@ CAMx模擬結果輸出為逐時之架構，然而空氣品質標準中懸浮微�
    3000.000       3000.000              83         137           1           2    
            0   10.00000       40.00000      0.0000000E+00    
    1O3D   2NO2D   3SO2D   4VOCD   5PM25D   6PM10D   7PNO3D   8PSO4D   9**O3_DE**    
+
 ###平行化版本    
 目前版本[dmavrg.f](https://github.com/sinotec2/CAMx_utility/blob/master/dmavrg.f)已經是平行化版本。    
 ###注意    
