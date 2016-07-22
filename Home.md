@@ -14,6 +14,8 @@ Generate max-day and max-hr [SURFER](http://www.goldensoftware.com/products/surf
 This program is used to filter and combine the CAMx deposition simulation results(.depn. files).([Chinese here]    (https://github.com/sinotec2/CAMx_utility/wiki/depo(cn)))     
 ####[dmavrg](https://github.com/sinotec2/CAMx_utility/wiki/dmavrg)    
 This routine calculate daily mean of average of a CAMx(UAM) formatted *FILE*, and outputs as another CAMx(UAM) formatted *FILE***D**.([Chinese here]    (https://github.com/sinotec2/CAMx_utility/wiki/dmavrg(cn)))     
+####[kmavrg](https://github.com/sinotec2/CAMx_utility/wiki/kmavrg)    
+This routine calculate vertical mean of average of a CAMx(UAM) formatted *FILE*, and outputs as another CAMx(UAM) formatted *FILE***L**.([Chinese here]    (https://github.com/sinotec2/CAMx_utility/wiki/kmavrg(cn)))     
 ####[raintime](https://github.com/sinotec2/CAMx_utility/wiki/raintime)    
 Calculate the rain time of 3D met file of CAMx inputs.([Chinese here](https://github.com/sinotec2/CAMx_utility/wiki/raintime(cn)))
 ####[over_avrg](https://github.com/sinotec2/CAMx_utility/wiki/cbin_avrg#simular-program-over_avrg)    
