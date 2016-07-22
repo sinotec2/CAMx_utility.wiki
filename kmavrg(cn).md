@@ -38,4 +38,4 @@ CAMx模式一般輸出結果為三度空間之架構，然而衛星觀測結果�
 目前版本[kmavrg.f](https://github.com/sinotec2/CAMx_utility/blob/master/kmavrg.f)已經是平行化版本。    
 ###注意    
 ####檔案字尾混淆    
-[`kmavrg`](https://github.com/sinotec2/CAMx_utility/blob/master/dmavrg.f)結果檔案名稱的字尾和[`slim`](https://github.com/sinotec2/CAMx_utility/blob/master/slim.f)一樣，都是*file***L*，在資料結構上都是屬於2維單層數據，但意義上有所不同，前者是垂直平均，後者是取地面層。所幸衛星數據範圍較大，解析度較低，一般以D2做為比較基準，而後者則為小範圍高解析度，一般以D4為基準，因此還不致造成嚴重混淆。    
+[`kmavrg`](https://github.com/sinotec2/CAMx_utility/blob/master/dmavrg.f)結果檔案名稱的字尾和[`slim`](https://github.com/sinotec2/CAMx_utility/blob/master/slim.f)一樣，都是*file***L**，在資料結構上都是屬於2維單層數據，但意義上有所不同，前者是垂直平均，後者是取地面層。所幸衛星數據範圍較大，解析度較低，一般以D2做為比較基準，而後者則為小範圍高解析度，一般以D4為基準，因此還不致造成嚴重混淆。    
