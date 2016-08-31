@@ -2,8 +2,8 @@
 This site is a collection of fortran programs dealing with CAMx(UAM) formatted file(s).    
 They are listed in an Alphabetic sequence.    
 Any questions and comments are welcomed to be sent to <sinotec2@gmail.com>.    
-####[addavrg](https://github.com/sinotec2/CAMx_utility/wiki/mavrg)    
-Addition of avrg's to the last (avrg) file. ([Chinese here](https://github.com/sinotec2/CAMx_utility/wiki/mavrg(cn)))    
+####[addavrg](https://github.com/sinotec2/CAMx_utility/wiki/addavrg)    
+Addition of avrg's to the last (avrg) file. ([Chinese here](https://github.com/sinotec2/CAMx_utility/wiki/addavrg-(cn)))    
 ####[avrg2grads.f](https://github.com/sinotec2/CAMx_utility/wiki/avrg2grads)    
 Used in [GrADS shaded-diagram plotting jobs](https://github.com/sinotec2/camxruns/wiki/GrADS-diagrams-of-camxruns#shaded-diagramavrg2grads-jobs)([Chinese here](https://github.com/sinotec2/CAMx_utility/wiki/avrg2grads(cn)))    
 ####[avrg2grads_all]()    
