@@ -8,7 +8,7 @@
 > for i in {01..12};do export a=con$i/10$i'_'4G'.S.grd02D'; export b=con$i/10$i'_'4C'.S.grd02D';export c=con$i/'4G4C.S.grd02D';**`addavrg`** $b $a $c ;done&    
 
 ###平行化版本    
-目前版本[addavrg.f](http://opentaipower.net/?p=332)為平行化版本。    
+目前版本[addavrg.f](https://github.com/sinotec2/CAMx_utility/blob/master/addavrg.f)為平行化版本。    
 ###檔案的時間性    
 由於此版並不會針對物質種類做時間的篩選，如夜間還是會做臭氧的計算，因此其結果須特別注意處理。    
 至於其他如24小時平均值、8小時平均值等，先進行時間平均或先進行相加再時間平均，結果是一樣的(算數中的分配律與結合律)。    
