@@ -8,7 +8,7 @@ Calculate the summation of  4G case and 4C case, repeat for 12 months:
 > for i in {01..12};do export a=con$i/10$i'_'4G'.S.grd02D'; export b=con$i/10$i'_'4C'.S.grd02D';export c=con$i/'4G4C.S.grd02D';**`addavrg`** $b $a $c ;done&    
 
 ###Versions    
-Current version of [addavrg.f](http://opentaipower.net/?p=332) is edited in parallel form。    
+Current version of [addavrg.f](https://github.com/sinotec2/CAMx_utility/blob/master/addavrg.f) is edited in parallel form。    
 ###Notice    
 Since this version of `addavrg` does not screen specific time for certain type of material, such as delete night time for ozone calculations, so the results should be treated with special attention.    
 In case of  the other time-structure such as 24-hour average or eight hours average value, no matter addition or time averaging is do first, the results will be the same (in accordance  with the distributive and collective laws in linear mathematics).    
