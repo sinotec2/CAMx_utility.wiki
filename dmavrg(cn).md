@@ -6,34 +6,39 @@ CAMx模擬結果輸出為逐時之架構，然而空氣品質標準中懸浮微�
 ### 結果檔案        
 [`dmavrg`](https://github.com/sinotec2/CAMx_utility/blob/master/dmavrg.f)執行結果只會產生一個檔，檔名為*FILE***D**，亦為[CAMx(UAM)](https://github.com/sinotec2/camxruns/wiki/CAMx(UAM)%E7%9A%84%E6%AA%94%E6%A1%88%E6%A0%BC%E5%BC%8F)格式檔案。    
 ### 使用範例    
->
-[kuang@master con09]$ [`pick`](https://github.com/sinotec2/CAMx_utility/blob/master/pick.f) 1009_bs.S.grd02    
- 1009_bs.S.grd02    
- BEG & END jules:       10243       10273    
- BEG & END dates:      100831      100930    
- BEG & END times:          20          20    
-   120.9900       23.61000               0  -124500.0      -205500.0    
-   3000.000       3000.000    
-   120.9900       23.61000               0  -124500.0      -205500.0    
-   3000.000       3000.000              83         137           1           2    
-           0   10.00000       40.00000      0.0000000E+00    
-   1O3   2NO2   3SO2   4VOC   5PM25   6PM10   7PNO3   8PSO4    
-[kuang@master con09]$ [`dmavrg`](https://github.com/sinotec2/CAMx_utility/blob/master/dmavrg.f) 1009_bs.S.grd02    
- 1009_bs.S.grd02    
- 1009_bs.S.grd02**D**    
- normal end    
-[kuang@master con09]$ [`pick`](https://github.com/sinotec2/CAMx_utility/blob/master/pick_avrg.f) 1009_bs.S.grd02D    
- 1009_bs.S.grd02D    
- BEG & END jules:       10243       10273    
- BEG & END dates:      100831      100930    
- BEG & END times:           0          23    
-   120.9900       23.61000               0  -124500.0      -205500.0    
-   3000.000       3000.000    
-   120.9900       23.61000               0  -124500.0      -205500.0    
-   3000.000       3000.000              83         137           1           2    
-           0   10.00000       40.00000      0.0000000E+00    
-   1O3D   2NO2D   3SO2D   4VOCD   5PM25D   6PM10D   7PNO3D   8PSO4D   9**O3_DE**    
+執行[`pick`](https://github.com/sinotec2/CAMx_utility/blob/master/pick_avrg.f)瞭解檔案目前狀態：
 
+     [kuang@master con09]$  pick 1009_bs.S.grd02    
+     1009_bs.S.grd02    
+     BEG & END jules:       10243       10273    
+     BEG & END dates:      100831      100930    
+     BEG & END times:          20          20    
+       120.9900       23.61000               0  -124500.0      -205500.0    
+       3000.000       3000.000    
+       120.9900       23.61000               0  -124500.0      -205500.0    
+       3000.000       3000.000              83         137           1           2    
+               0   10.00000       40.00000      0.0000000E+00    
+       1O3   2NO2   3SO2   4VOC   5PM25   6PM10   7PNO3   8PSO4    
+執行[`dmavrg`](https://github.com/sinotec2/CAMx_utility/blob/master/dmavrg.f)
+
+    [kuang@master con09]$ dmavrg 1009_bs.S.grd02    
+     1009_bs.S.grd02    
+     1009_bs.S.grd02**D**    
+     normal end    
+再次執行[`pick`](https://github.com/sinotec2/CAMx_utility/blob/master/pick_avrg.f)
+    
+    [kuang@master con09]$ pick 1009_bs.S.grd02D    
+     1009_bs.S.grd02D    
+     BEG & END jules:       10243       10273    
+     BEG & END dates:      100831      100930    
+     BEG & END times:           0          23    
+       120.9900       23.61000               0  -124500.0      -205500.0    
+       3000.000       3000.000    
+       120.9900       23.61000               0  -124500.0      -205500.0    
+       3000.000       3000.000              83         137           1           2    
+               0   10.00000       40.00000      0.0000000E+00    
+       1O3D   2NO2D   3SO2D   4VOCD   5PM25D   6PM10D   7PNO3D   8PSO4D   9**O3_DE**    
+    
 ### 平行化版本    
 目前版本[dmavrg.f](https://github.com/sinotec2/CAMx_utility/blob/master/dmavrg.f)已經是平行化版本。    
 ### 注意    
